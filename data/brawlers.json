@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "generatedFrom": "BrawlAPI catalog snapshot",
-  "generatedAt": "2026-12-02T22:48:59.279Z",
+  "generatedAt": "2026-12-04T02:03:32.076Z",
   "count": 109,
   "brawlers": [
     {
@@ -1617,29 +1617,7 @@
       "gears": [],
       "hyperCharges": [],
       "overdrives": [],
-      "buffies": [
-        {
-          "id": "buffie:gadget:SHADE",
-          "name": "Longarms Buffie",
-          "description": "Shade by FlyingSeaFairy782118 3w See More Shade Builds Top Shade Players 1 『火|Tɪᴇs🥀』 Mike stinks 12411 2 ༏ ℷཀ cen𐕣rlx holy grail 10054 3 𝐒𝐢𝐫 Funtime Fallen Angels 7541 4 Mikee Mikee 6313 5 w1ndyyy 6074 6 JLD|Dynamix Arena Prestige 5049 7 Neut.",
-          "imageUrl": null,
-          "released": true
-        },
-        {
-          "id": "buffie:gadget:SHADE",
-          "name": "Jump Scare Buffie",
-          "description": "Shade by FlyingSeaFairy782118 3w See More Shade Builds Top Shade Players 1 『火|Tɪᴇs🥀』 Mike stinks 12411 2 ༏ ℷཀ cen𐕣rlx holy grail 10054 3 𝐒𝐢𝐫 Funtime Fallen Angels 7541 4 Mikee Mikee 6313 5 w1ndyyy 6074 6 JLD|Dynamix Arena Prestige 5049 7 Neut.",
-          "imageUrl": null,
-          "released": true
-        },
-        {
-          "id": "buffie:starPower:SHADE",
-          "name": "Hardened Hoodie Buffie",
-          "description": "Shade by FlyingSeaFairy782118 3w See More Shade Builds Top Shade Players 1 『火|Tɪᴇs🥀』 Mike stinks 12411 2 ༏ ℷཀ cen𐕣rlx holy grail 10054 3 𝐒𝐢𝐫 Funtime Fallen Angels 7541 4 Mikee Mikee 6313 5 w1ndyyy 6074 6 JLD|Dynamix Arena Prestige 5049 7 Neut.",
-          "imageUrl": null,
-          "released": true
-        }
-      ],
+      "buffies": [],
       "dataCompleteness": {
         "identity": true,
         "portrait": true,
@@ -1648,7 +1626,7 @@
         "gears": false,
         "hyperCharges": false,
         "overdrives": false,
-        "buffies": true
+        "buffies": false
       }
     },
     {
@@ -6676,28 +6654,28 @@
         {
           "id": "buffie:gadget:POCO",
           "name": "Tuning Fork Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 1w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 сашо фары 3089 6 TO TY doigts d’pied 3073 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 frd Showdown 3041 10 Flixzyなさた🥷🤍 3037 11 GALEGO DUKE BRAWL 3036 12 mk|p0kv10 ブレロガチ勢 3036 13 EVIL.",
+          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 2w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 TO TY doigts d’pied 3073 6 сашо фары 3069 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 Flixzyなさた🥷🤍 3037 10 GALEGO DUKE BRAWL 3036 11 mk|p0kv10 ブレロガチ勢 3036 12 EVIL.",
           "imageUrl": null,
           "released": true
         },
         {
           "id": "buffie:gadget:POCO",
           "name": "Protective Tunes Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 1w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 сашо фары 3089 6 TO TY doigts d’pied 3073 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 frd Showdown 3041 10 Flixzyなさた🥷🤍 3037 11 GALEGO DUKE BRAWL 3036 12 mk|p0kv10 ブレロガチ勢 3036 13 EVIL.",
+          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 2w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 TO TY doigts d’pied 3073 6 сашо фары 3069 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 Flixzyなさた🥷🤍 3037 10 GALEGO DUKE BRAWL 3036 11 mk|p0kv10 ブレロガチ勢 3036 12 EVIL.",
           "imageUrl": null,
           "released": true
         },
         {
           "id": "buffie:starPower:POCO",
           "name": "Da Capo Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 1w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 сашо фары 3089 6 TO TY doigts d’pied 3073 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 frd Showdown 3041 10 Flixzyなさた🥷🤍 3037 11 GALEGO DUKE BRAWL 3036 12 mk|p0kv10 ブレロガチ勢 3036 13 EVIL.",
+          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 2w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 TO TY doigts d’pied 3073 6 сашо фары 3069 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 Flixzyなさた🥷🤍 3037 10 GALEGO DUKE BRAWL 3036 11 mk|p0kv10 ブレロガチ勢 3036 12 EVIL.",
           "imageUrl": null,
           "released": true
         },
         {
           "id": "buffie:starPower:POCO",
           "name": "Screeching Solo Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 1w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 сашо фары 3089 6 TO TY doigts d’pied 3073 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 frd Showdown 3041 10 Flixzyなさた🥷🤍 3037 11 GALEGO DUKE BRAWL 3036 12 mk|p0kv10 ブレロガチ勢 3036 13 EVIL.",
+          "description": "Build by ChargingStrawberry735960 2w Bad Poco A terrible build for a terrible brawler by ShieldingBlueberry292217 2w See More Poco Builds Top Poco Players 1 папочка культ еслихочешьрежь 3933 2 W2spG0at BOTS EVERY GAME 3381 3 自由飞翔 Kids 3120 4 toimeme 3115 5 TO TY doigts d’pied 3073 6 сашо фары 3069 7 Rozin🩵Poco 3062 8 Chill broo🙂‍↔️ 3050 9 Flixzyなさた🥷🤍 3037 10 GALEGO DUKE BRAWL 3036 11 mk|p0kv10 ブレロガチ勢 3036 12 EVIL.",
           "imageUrl": null,
           "released": true
         }
@@ -7920,6 +7898,6 @@
     "gears": 0,
     "hyperCharges": 0,
     "overdrives": 0,
-    "buffies": 24
+    "buffies": 23
   }
 }
