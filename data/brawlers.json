@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "generatedFrom": "BrawlAPI catalog snapshot",
-  "generatedAt": "2026-12-06T08:57:39.476Z",
+  "generatedAt": "2026-12-07T09:55:11.688Z",
   "count": 109,
   "brawlers": [
     {
@@ -6921,28 +6921,28 @@
         {
           "id": "buffie:gadget:EL_PRIMO",
           "name": "Suplex Supplement Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Best El Primo Build (Brawl Ball) Works best with buffies.",
+          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
           "imageUrl": null,
           "released": true
         },
         {
           "id": "buffie:gadget:EL_PRIMO",
           "name": "Asteroid Belt Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Best El Primo Build (Brawl Ball) Works best with buffies.",
+          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
           "imageUrl": null,
           "released": true
         },
         {
           "id": "buffie:starPower:EL_PRIMO",
           "name": "El Fuego Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Best El Primo Build (Brawl Ball) Works best with buffies.",
+          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
           "imageUrl": null,
           "released": true
         },
         {
           "id": "buffie:starPower:EL_PRIMO",
           "name": "Meteor Rush Buffie",
-          "description": "Build by ChargingStrawberry735960 2w Best El Primo Build (Brawl Ball) Works best with buffies.",
+          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
           "imageUrl": null,
           "released": true
         }
