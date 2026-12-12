@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "generatedFrom": "BrawlAPI catalog snapshot",
-  "generatedAt": "2026-12-11T16:31:40.594Z",
+  "generatedAt": "2026-12-12T15:40:14.626Z",
   "count": 109,
   "brawlers": [
     {
@@ -6917,36 +6917,7 @@
       "gears": [],
       "hyperCharges": [],
       "overdrives": [],
-      "buffies": [
-        {
-          "id": "buffie:gadget:EL_PRIMO",
-          "name": "Suplex Supplement Buffie",
-          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
-          "imageUrl": null,
-          "released": true
-        },
-        {
-          "id": "buffie:gadget:EL_PRIMO",
-          "name": "Asteroid Belt Buffie",
-          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
-          "imageUrl": null,
-          "released": true
-        },
-        {
-          "id": "buffie:starPower:EL_PRIMO",
-          "name": "El Fuego Buffie",
-          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
-          "imageUrl": null,
-          "released": true
-        },
-        {
-          "id": "buffie:starPower:EL_PRIMO",
-          "name": "Meteor Rush Buffie",
-          "description": "Build by ChargingStrawberry735960 3w Best El Primo Build (Brawl Ball) Works best with buffies.",
-          "imageUrl": null,
-          "released": true
-        }
-      ],
+      "buffies": [],
       "dataCompleteness": {
         "identity": true,
         "portrait": true,
@@ -6955,7 +6926,7 @@
         "gears": false,
         "hyperCharges": false,
         "overdrives": false,
-        "buffies": true
+        "buffies": false
       }
     },
     {
@@ -7869,6 +7840,6 @@
     "gears": 0,
     "hyperCharges": 0,
     "overdrives": 0,
-    "buffies": 22
+    "buffies": 21
   }
 }
