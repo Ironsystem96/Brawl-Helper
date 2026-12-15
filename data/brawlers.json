@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "generatedFrom": "BrawlAPI catalog snapshot",
-  "generatedAt": "2026-12-14T15:48:09.565Z",
+  "generatedAt": "2026-12-15T20:24:47.342Z",
   "count": 109,
   "brawlers": [
     {
@@ -4813,7 +4813,7 @@
         {
           "id": "buffie:gadget:SURGE",
           "name": "Power Shield Buffie",
-          "description": "If Surge is hit during Power Shield, Gadget cooldown is decreased by 50%.",
+          "description": "If Surge is hit during Power Shield, Gadget cooldown is decreased by 30%.",
           "imageUrl": null,
           "released": true
         },
@@ -7404,7 +7404,7 @@
         {
           "id": "buffie:starPower:RICO",
           "name": "Robo Retreat Buffie",
-          "description": "Increase movement speed by up to 60% when Rico is at 10% health.",
+          "description": "Increase movement speed by up to 40% when Rico is at 10% health.",
           "imageUrl": null,
           "released": true
         },
