@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T20:26:19.973Z",
+  "generatedAt": "2026-12-16T12:33:46.593Z",
   "sources": [
     {
       "name": "BrawlAPI Brawler catalog",
@@ -346,7 +346,7 @@
           "winRate": 53.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/shelly",
@@ -860,7 +860,7 @@
           "winRate": 51.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/colt",
@@ -1374,7 +1374,7 @@
           "winRate": 54.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/bull",
@@ -1888,7 +1888,7 @@
           "winRate": 53.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/brock",
@@ -2402,7 +2402,7 @@
           "winRate": 51.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/rico",
@@ -2922,10 +2922,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/spike",
-          "winRate": 51.5,
+          "winRate": 51.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/spike",
@@ -3365,10 +3365,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/barley",
-          "winRate": 50.1,
+          "winRate": 50,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/barley",
@@ -3808,10 +3808,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/jessie",
-          "winRate": 56.2,
+          "winRate": 56.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/jessie",
@@ -4321,10 +4321,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/nita",
-          "winRate": 56.4,
+          "winRate": 56.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/nita",
@@ -4759,7 +4759,7 @@
           "winRate": 49.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/dynamike",
@@ -5247,7 +5247,7 @@
           "winRate": 55.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/el-primo",
@@ -5761,7 +5761,7 @@
           "winRate": 49.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/mortis",
@@ -6275,7 +6275,7 @@
           "winRate": 49.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/crow",
@@ -6760,10 +6760,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/poco",
-          "winRate": 52.7,
+          "winRate": 52.6,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/poco",
@@ -7274,10 +7274,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/bo",
-          "winRate": 57.1,
+          "winRate": 57,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/bo",
@@ -7712,7 +7712,7 @@
           "winRate": 51.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/piper",
@@ -8139,10 +8139,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/pam",
-          "winRate": 53.8,
+          "winRate": 53.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/pam",
@@ -8586,7 +8586,7 @@
           "winRate": 55.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/tara",
@@ -9029,7 +9029,7 @@
           "winRate": 54.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/darryl",
@@ -9460,10 +9460,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/penny",
-          "winRate": 52.4,
+          "winRate": 52.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/penny",
@@ -9983,10 +9983,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/frank",
-          "winRate": 54.5,
+          "winRate": 54.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/frank",
@@ -10417,10 +10417,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/gene",
-          "winRate": 49.6,
+          "winRate": 49.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/gene",
@@ -10860,7 +10860,7 @@
           "winRate": 52.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/tick",
@@ -11373,7 +11373,7 @@
           "winRate": 52.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/leon",
@@ -11808,7 +11808,7 @@
           "winRate": 57.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/rosa",
@@ -12243,7 +12243,7 @@
           "winRate": 54.6,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/carl",
@@ -12757,7 +12757,7 @@
           "winRate": 56.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/bibi",
@@ -13268,10 +13268,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/8-bit",
-          "winRate": 55.4,
+          "winRate": 55.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/8-bit",
@@ -13706,7 +13706,7 @@
           "winRate": 54.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/sandy",
@@ -14150,7 +14150,7 @@
           "winRate": 53.6,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/bea",
@@ -14669,10 +14669,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/emz",
-          "winRate": 55.7,
+          "winRate": 55.6,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/emz",
@@ -15103,10 +15103,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/mr-p",
-          "winRate": 58.8,
+          "winRate": 58.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/mr-p",
@@ -15626,10 +15626,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/max",
-          "winRate": 49.5,
+          "winRate": 49.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/max",
@@ -16060,10 +16060,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/jacky",
-          "winRate": 56.4,
+          "winRate": 56.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/jacky",
@@ -16495,10 +16495,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/gale",
-          "winRate": 54.9,
+          "winRate": 54.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/gale",
@@ -16930,10 +16930,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/nani",
-          "winRate": 49.2,
+          "winRate": 49.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/nani",
@@ -17365,10 +17365,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/sprout",
-          "winRate": 53.4,
+          "winRate": 53.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/sprout",
@@ -17882,7 +17882,7 @@
           "winRate": 54.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/surge",
@@ -18396,7 +18396,7 @@
           "winRate": 52.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/colette",
@@ -18884,7 +18884,7 @@
           "winRate": 50.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/amber",
@@ -19319,7 +19319,7 @@
           "winRate": 55.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/lou",
@@ -19760,10 +19760,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/byron",
-          "winRate": 50.4,
+          "winRate": 50.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/byron",
@@ -20195,7 +20195,7 @@
       },
       "meta": {
         "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/edgar",
-        "sample": 861,
+        "sample": 862,
         "gadget": [
           {
             "name": "Hardcore",
@@ -20267,10 +20267,10 @@
         ],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/edgar",
-          "winRate": 54.6,
+          "winRate": 54.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/edgar",
@@ -20421,7 +20421,7 @@
               "score": 158.6
             }
           ],
-          "sample": 861
+          "sample": 862
         }
       },
       "coverage": {
@@ -20704,7 +20704,7 @@
           "winRate": 50,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/ruffs",
@@ -21139,7 +21139,7 @@
           "winRate": 51.6,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/stu",
@@ -21571,10 +21571,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/belle",
-          "winRate": 53.1,
+          "winRate": 53,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/belle",
@@ -22009,7 +22009,7 @@
           "winRate": 51.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/squeak",
@@ -22444,7 +22444,7 @@
           "winRate": 53.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/grom",
@@ -22879,7 +22879,7 @@
           "winRate": 50.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/buzz",
@@ -23393,7 +23393,7 @@
           "winRate": 54.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/griff",
@@ -23825,10 +23825,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/ash",
-          "winRate": 57.7,
+          "winRate": 57.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/ash",
@@ -24327,7 +24327,7 @@
           "winRate": 53.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/meg",
@@ -24762,7 +24762,7 @@
           "winRate": 51.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/lola",
@@ -25160,7 +25160,7 @@
       },
       "meta": {
         "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/fang",
-        "sample": 280,
+        "sample": 281,
         "gadget": [
           {
             "name": "Roundhouse Kick",
@@ -25206,7 +25206,7 @@
           "winRate": 52.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/fang",
@@ -25357,7 +25357,7 @@
               "score": 65.7
             }
           ],
-          "sample": 280
+          "sample": 281
         }
       },
       "coverage": {
@@ -25649,7 +25649,7 @@
           "winRate": 55.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/eve",
@@ -26092,7 +26092,7 @@
           "winRate": 55.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/janet",
@@ -26535,7 +26535,7 @@
           "winRate": 52.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/bonnie",
@@ -26969,7 +26969,7 @@
           "winRate": 53.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/otis",
@@ -27404,7 +27404,7 @@
           "winRate": 52.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/sam",
@@ -27892,7 +27892,7 @@
           "winRate": 51.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/gus",
@@ -28327,7 +28327,7 @@
           "winRate": 55.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/buster",
@@ -28787,7 +28787,7 @@
           "winRate": 54,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/chester",
@@ -29216,10 +29216,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/gray",
-          "winRate": 54.5,
+          "winRate": 54.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/gray",
@@ -29684,7 +29684,7 @@
           "winRate": 52.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/mandy",
@@ -30123,10 +30123,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/r-t",
-          "winRate": 56.1,
+          "winRate": 56,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/r-t",
@@ -30560,7 +30560,7 @@
           "winRate": 54.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/willow",
@@ -31001,10 +31001,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/maisie",
-          "winRate": 53,
+          "winRate": 52.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/maisie",
@@ -31444,10 +31444,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/hank",
-          "winRate": 56.7,
+          "winRate": 56.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/hank",
@@ -31890,7 +31890,7 @@
           "winRate": 52.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/cordelius",
@@ -32330,10 +32330,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/doug",
-          "winRate": 57.2,
+          "winRate": 57,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/doug",
@@ -32764,10 +32764,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/pearl",
-          "winRate": 56.7,
+          "winRate": 56.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/pearl",
@@ -33209,7 +33209,7 @@
       },
       "meta": {
         "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/chuck",
-        "sample": 105,
+        "sample": 106,
         "gadget": [
           {
             "name": "Rerouting",
@@ -33219,7 +33219,7 @@
         "starPower": [
           {
             "name": "Pit Stop",
-            "pick": 76
+            "pick": 75
           }
         ],
         "gears": [
@@ -33233,7 +33233,7 @@
           },
           {
             "name": "Health",
-            "pick": 19
+            "pick": 18
           },
           {
             "name": "Gadget Cooldown",
@@ -33252,10 +33252,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/chuck",
-          "winRate": 57.5,
+          "winRate": 57.6,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/chuck",
@@ -33406,7 +33406,7 @@
               "score": 62.3
             }
           ],
-          "sample": 105
+          "sample": 106
         }
       },
       "coverage": {
@@ -33690,7 +33690,7 @@
           "winRate": 53.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/charlie",
@@ -34125,7 +34125,7 @@
           "winRate": 53.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/mico",
@@ -34557,10 +34557,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/kit",
-          "winRate": 50,
+          "winRate": 50.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/kit",
@@ -34976,10 +34976,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/larry-lawrie",
-          "winRate": 53.5,
+          "winRate": 53.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/larry-lawrie",
@@ -35272,7 +35272,7 @@
           "winRate": 56.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/melodie",
@@ -35704,10 +35704,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/angelo",
-          "winRate": 52.4,
+          "winRate": 52.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/angelo",
@@ -36139,10 +36139,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/draco",
-          "winRate": 54.3,
+          "winRate": 54.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/draco",
@@ -36586,7 +36586,7 @@
           "winRate": 52.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/lily",
@@ -37020,7 +37020,7 @@
           "winRate": 49.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/berry",
@@ -37452,10 +37452,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/clancy",
-          "winRate": 57.4,
+          "winRate": 57.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/clancy",
@@ -37887,10 +37887,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/moe",
-          "winRate": 53.8,
+          "winRate": 53.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/moe",
@@ -38331,10 +38331,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/kenji",
-          "winRate": 52.7,
+          "winRate": 52.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/kenji",
@@ -38830,7 +38830,7 @@
           "winRate": 46.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/shade",
@@ -39273,7 +39273,7 @@
           "winRate": 56.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/juju",
@@ -39862,10 +39862,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/meeple",
-          "winRate": 51.9,
+          "winRate": 52,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/meeple",
@@ -40327,10 +40327,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/ollie",
-          "winRate": 56.9,
+          "winRate": 57.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/ollie",
@@ -40759,10 +40759,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/lumi",
-          "winRate": 48.6,
+          "winRate": 48.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/lumi",
@@ -41194,10 +41194,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/finx",
-          "winRate": 53.5,
+          "winRate": 53.6,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/finx",
@@ -41629,10 +41629,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/jae-yong",
-          "winRate": 50.8,
+          "winRate": 51,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/jae-yong",
@@ -42059,10 +42059,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/kaze",
-          "winRate": 50.1,
+          "winRate": 50.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/kaze",
@@ -42494,10 +42494,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/alli",
-          "winRate": 51.6,
+          "winRate": 51.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/alli",
@@ -42962,7 +42962,7 @@
           "winRate": 55.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/trunk",
@@ -43413,7 +43413,7 @@
           "winRate": 54.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/mina",
@@ -43853,10 +43853,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/ziggy",
-          "winRate": 53.1,
+          "winRate": 53.2,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/ziggy",
@@ -44294,7 +44294,7 @@
           "winRate": 51.5,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/pierce",
@@ -44737,7 +44737,7 @@
           "winRate": 54.1,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/gigi",
@@ -45133,10 +45133,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/glowy",
-          "winRate": 57.7,
+          "winRate": 57.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/glowy",
@@ -45430,7 +45430,7 @@
           "winRate": 53.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/sirius",
@@ -45862,10 +45862,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/najia",
-          "winRate": 54.1,
+          "winRate": 54.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/najia",
@@ -46300,7 +46300,7 @@
           "winRate": 58,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/damian",
@@ -46732,10 +46732,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/starr-nova",
-          "winRate": 58.5,
+          "winRate": 58.7,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/starr-nova",
@@ -47167,10 +47167,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/bolt",
-          "winRate": 57.2,
+          "winRate": 57.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/bolt",
@@ -47615,7 +47615,7 @@
           "winRate": 54.9,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/nori",
@@ -48056,10 +48056,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/wendy",
-          "winRate": 52.2,
+          "winRate": 52.4,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/wendy",
@@ -48490,10 +48490,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/cosmo",
-          "winRate": 56.7,
+          "winRate": 56.8,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/cosmo",
@@ -48828,10 +48828,10 @@
         "buffies": [],
         "stats": {
           "sourceUrl": "https://brawltime.ninja/tier-list/brawler/vince",
-          "winRate": 59.2,
+          "winRate": 59.3,
           "pickRate": null,
           "adjustedWinRate": null,
-          "updatedAt": "2026-12-15T20:24:47.342Z"
+          "updatedAt": "2026-12-16T12:32:09.006Z"
         },
         "noff": {
           "sourceUrl": "https://www.noff.gg/brawl-stars/app/brawler/vince",
