@@ -1,7 +1,5 @@
 {
-  "checkedAt": "2026-12-27T07:48:43.107Z",
-  "status": "warning",
-  "warnings": [
-    "Brawl Time Ninja coverage below 50%"
-  ]
+  "checkedAt": "2026-12-28T08:20:51.353Z",
+  "status": "ok",
+  "warnings": []
 }
