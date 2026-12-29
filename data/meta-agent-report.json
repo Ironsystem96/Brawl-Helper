@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:20:51.314Z",
+  "generatedAt": "2026-12-29T08:27:07.649Z",
   "agent": "Brawl Helper Meta Agent",
   "policy": {
     "externalMetaFirst": true,
@@ -15,7 +15,7 @@
       "role": "battle_stats",
       "enabled": true,
       "coverage": 106,
-      "updatedAt": "2026-12-28T08:19:02.483Z",
+      "updatedAt": "2026-12-29T08:25:59.846Z",
       "ageHours": 0,
       "status": "ok"
     },
@@ -24,10 +24,10 @@
       "name": "Brawl Time Ninja",
       "role": "battle_stats",
       "enabled": true,
-      "coverage": 108,
-      "updatedAt": "2026-12-28T08:19:02.483Z",
+      "coverage": 0,
+      "updatedAt": "2026-12-29T08:25:59.846Z",
       "ageHours": 0,
-      "status": "ok"
+      "status": "missing"
     },
     {
       "id": "noff",
@@ -35,7 +35,7 @@
       "role": "builds",
       "enabled": true,
       "coverage": 106,
-      "updatedAt": "2026-12-28T08:19:02.483Z",
+      "updatedAt": "2026-12-29T08:25:59.846Z",
       "ageHours": 0,
       "status": "ok"
     },
@@ -45,7 +45,7 @@
       "role": "events_stats_catalog",
       "enabled": true,
       "coverage": 109,
-      "updatedAt": "2026-12-28T08:19:02.483Z",
+      "updatedAt": "2026-12-29T08:25:59.846Z",
       "ageHours": 0,
       "status": "ok"
     },
@@ -55,7 +55,7 @@
       "role": "official_account_game_data",
       "enabled": true,
       "coverage": 109,
-      "updatedAt": "2026-12-28T08:19:02.483Z",
+      "updatedAt": "2026-12-29T08:25:59.846Z",
       "ageHours": 0,
       "status": "ok"
     }
@@ -65,5 +65,7 @@
     "brawlersWithModeMeta": 106,
     "lowConfidence": 1
   },
-  "warnings": []
+  "warnings": [
+    "Brawl Time Ninja coverage below 50%."
+  ]
 }
